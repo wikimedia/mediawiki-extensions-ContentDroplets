@@ -18,6 +18,7 @@ ext.contentdroplets.object.Icon.prototype.getFormItems = function () {
 		{
 			name: 1,
 			label: mw.message( 'contentdroplets-droplet-icon-class-label' ).text(),
+			help: mw.message( 'contentdroplets-droplet-icon-class-help' ).text(),
 			type: 'text'
 		},
 		{
@@ -36,6 +37,12 @@ ext.contentdroplets.object.Icon.prototype.getFormItems = function () {
 			name: 4,
 			label: mw.message( 'contentdroplets-droplet-icon-orientation-label' ).text(),
 			help: mw.message( 'contentdroplets-droplet-icon-orientation-help' ).text(),
+			type: 'text'
+		},
+		{
+			name: 5,
+			label: mw.message( 'contentdroplets-droplet-icon-alt-label' ).text(),
+			help: mw.message( 'contentdroplets-droplet-icon-alt-help' ).text(),
 			type: 'text'
 		}
 	];
