@@ -46,5 +46,8 @@
 	"contentdroplets-toolbar-icon-title": "Title for icon in VisualEditor toolbar",
 	"contentdroplets-droplet-icon-font-size-help": "{{doc-important|Do not translate \"'''15px, 0.83em and 1.2rem'''\".}} Help text for input field to set font size of icon",
 	"contentdroplets-droplet-icon-color-help": "{{doc-important|Do not translate \"'''yellows, blue and black'''\".}} Help text for input field to set color of icon",
-	"contentdroplets-droplet-icon-orientation-help": "{{doc-important|Do not translate \"'''baseline, text-top, text-bottom, sub and super'''\".}} Help text for input field to set vertical align value"
+	"contentdroplets-droplet-icon-orientation-help": "{{doc-important|Do not translate \"'''baseline, text-top, text-bottom, sub and super'''\".}} Help text for input field to set vertical align value",
+	"contentdroplets-droplet-icon-class-help": "{{doc-important|Do not translate \"'''bi bi-clock'''\" and \"'''fa-solid fa-house'''\".}} Help text for input field to specify the icon CSS class",
+	"contentdroplets-droplet-icon-alt-label": "Label for input field to set a text alternative for the icon",
+	"contentdroplets-droplet-icon-alt-help": "Help text for input field to set a text alternative for the icon"
 }

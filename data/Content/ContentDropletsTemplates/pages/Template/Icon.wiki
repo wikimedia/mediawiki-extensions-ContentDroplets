@@ -1,1 +1,5 @@
-<span {{#ifeq:{{#sub:{{{1|bi bi-clock}}}|0|2}}|bi|class="{{{1|bi bi-clock}}}"|}} style="{{#if:{{{2|}}}|font-size:{{{2|}}};|}}{{#if:{{{3|}}}|color:{{{3|}}};|}}{{#if:{{{4|}}}|vertical-align:{{{4|}}};|vertical-align:middle;}}>{{#ifeq:{{#sub:{{{1|}}}|0|2}}|fa|{{#fas:{{{1|}}}}}|}}</span>
+<span {{#ifeq:{{#sub:{{{1|bi bi-clock}}}|0|2}}|bi|class="{{{1|bi bi-clock}}}"|}} style="{{#if:{{{2|}}}|font-size:{{{2|}}};|}}{{#if:{{{3|}}}|color:{{{3|}}};|}}{{#if:{{{4|}}}|vertical-align:{{{4|}}};|vertical-align:middle;}}" {{#if:{{{5|}}}|role="img" aria-label="{{{5|}}}"|aria-hidden="true"}}>{{#ifeq:{{#sub:{{{1|}}}|0|2}}|fa|{{#fas:{{{1|}}}}}|}}</span><noinclude>
+This template is used by the content droplet "Icon". Changes to it affect every page that uses the droplet.
+
+Parameters: 1 = icon CSS class (Bootstrap Icons, e.g. <code>bi bi-clock</code>, or Font Awesome Free, e.g. <code>fa-solid fa-house</code>), 2 = font size, 3 = color, 4 = vertical alignment, 5 = description for screen readers (if empty, the icon is hidden from screen readers).
+</noinclude>
