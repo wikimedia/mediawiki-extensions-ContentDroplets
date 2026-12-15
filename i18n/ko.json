@@ -5,7 +5,6 @@
 			"Ykhwong"
 		]
 	},
-	"contentdroplet-dialog-action-close": "취소",
 	"contentdroplets-desc": "미리 정의된 콘텐츠 스니펫을 삽입하기 위한 시각편집기 통합 기능",
 	"contentdroplets-droplet-text-box-success": "성공 메시지",
 	"contentdroplets-droplet-text-box-warning": "경고 메시지",
@@ -39,6 +38,7 @@
 	"contentdroplets-droplet-icon-name": "아이콘",
 	"contentdroplets-droplet-icon-description": "아이콘을 삽입",
 	"contentdroplet-droplets-dialog-title": "콘텐츠 방울",
+	"contentdroplet-dialog-action-close": "취소",
 	"contentdroplet-dialog-action-insert": "삽입",
 	"contentdroplets-droplet-code-name": "코드",
 	"contentdroplets-droplet-code-desc": "코드 예제를 위한 강조 표시된 부분",
