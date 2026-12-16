@@ -45,5 +45,8 @@
 	"contentdroplets-toolbar-icon-title": "Engadir pingas de contido",
 	"contentdroplets-droplet-icon-font-size-help": "Para axustar o tamaño da fonte, cómpre especificar a unidade; por exemplo, 15px, 0.83em ou 1.2rem",
 	"contentdroplets-droplet-icon-color-help": "Todos os valores hexadecimais (por exemplo, «#3366cc») pódense usar para as cores, así como descricións de cores CSS como «yellow», «blue» ou «black»",
-	"contentdroplets-droplet-icon-orientation-help": "Pódense definir valores para a propiedade CSS «vertical-align» para axustar a aliñación da icona: «baseline», «text-top», «text-bottom», «sub» ou «super»"
+	"contentdroplets-droplet-icon-orientation-help": "Pódense definir valores para a propiedade CSS «vertical-align» para axustar a aliñación da icona: «baseline», «text-top», «text-bottom», «sub» ou «super»",
+	"contentdroplets-droplet-icon-class-help": "Admítense iconas de Bootstrap (por exemplo, «bi bi-clock») e iconas de Font Awesome Free (por exemplo, «fa-solid fa-house»). Outras clases non mostran ningunha icona.",
+	"contentdroplets-droplet-icon-alt-label": "Descrición para lectores de pantalla",
+	"contentdroplets-droplet-icon-alt-help": "Describe o significado da icona se transmite información. Déixao en branco se a icona é puramente decorativa; nese caso, agocharase nos lectores de pantalla."
 }

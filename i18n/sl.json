@@ -42,5 +42,8 @@
 	"contentdroplets-droplet-code-name": "Koda",
 	"contentdroplets-droplet-code-desc": "Označen razdelek za zglede kode",
 	"contentdroplets-droplet-dialog-search-placeholder-label": "Iskanje kapljic vsebine",
-	"contentdroplets-toolbar-icon-title": "Dodajanje kapljic vsebine"
+	"contentdroplets-toolbar-icon-title": "Dodajanje kapljic vsebine",
+	"contentdroplets-droplet-icon-class-help": "Podprte so ikone Bootstrap (npr. »bi bi-clock«) in brezplačne ikone Font Awesome (npr. »fa-solid fa-house«). Drugi razredi ne prikazujejo ikone.",
+	"contentdroplets-droplet-icon-alt-label": "Opis za bralnike zaslona",
+	"contentdroplets-droplet-icon-alt-help": "Če ikona sporoča informacije, opišite njen pomen. Če je ikona zgolj dekorativna, pustite polje prazno; v tem primeru bo skrita pred bralniki zaslona."
 }
