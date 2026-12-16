@@ -2,6 +2,7 @@ ext.contentdroplets.ui.ContentDropletsDialog = function () {
 	// Parent constructor
 	ext.contentdroplets.ui.ContentDropletsDialog.super.apply( this, arguments );
 
+	this.onKeyDown = this.onKeyDown.bind( this );
 	this.$element.addClass( 'contentdroplets-dialog' );
 };
 
@@ -95,6 +96,52 @@ ext.contentdroplets.ui.ContentDropletsDialog.prototype.getSetupProcess = functio
 		this, data
 	).next( function () {
 		this.content.resetSearch();
+	}, this );
+};
+
+/**
+ * Focus the search widget when the user types a character when nothing else is focused
+ *
+ * @param {KeyboardEvent} event
+ */
+ext.contentdroplets.ui.ContentDropletsDialog.prototype.onKeyDown = function ( event ) {
+	if ( !this.manager ||
+		this.manager.getCurrentWindow() !== this ||
+		!this.content.searchWidget ||
+		!this.content.searchWidget.isVisible() ||
+		![ document.body, this.$frame[ 0 ], this.$content[ 0 ] ].includes( document.activeElement ) ||
+		!event.key ) {
+		return;
+	}
+	const isPaste = ( event.ctrlKey || event.metaKey ) && event.key.toLowerCase() === 'v';
+	const isPrintable = [ ...event.key ].length === 1;
+	// AltGr is reported as Ctrl+Alt on Windows, and must not count as a shortcut modifier
+	const hasShortcutModifier = !event.getModifierState( 'AltGraph' ) &&
+		( event.ctrlKey || event.metaKey || event.altKey );
+
+	if ( event.isComposing || !( isPaste || ( isPrintable && !hasShortcutModifier ) ) ) {
+		return;
+	}
+	this.content.searchWidget.focus();
+	if ( !isPaste ) {
+		this.content.searchWidget.moveCursorToEnd();
+	}
+};
+
+ext.contentdroplets.ui.ContentDropletsDialog.prototype.getReadyProcess = function ( data ) {
+	return ext.contentdroplets.ui.ContentDropletsDialog.super.prototype.getReadyProcess.call(
+		this, data
+	).next( function () {
+		document.removeEventListener( 'keydown', this.onKeyDown );
+		document.addEventListener( 'keydown', this.onKeyDown );
+	}, this );
+};
+
+ext.contentdroplets.ui.ContentDropletsDialog.prototype.getHoldProcess = function ( data ) {
+	return ext.contentdroplets.ui.ContentDropletsDialog.super.prototype.getHoldProcess.call(
+		this, data
+	).next( function () {
+		document.removeEventListener( 'keydown', this.onKeyDown );
 	}, this );
 };
 
