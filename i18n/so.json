@@ -45,5 +45,8 @@
 	"contentdroplets-toolbar-icon-title": "Ku dar dhibco nuxur ah",
 	"contentdroplets-droplet-icon-font-size-help": "Si loo hagaajiyo cabbirka farta, waa in la qeexaa halbeegga, tusaale ahaan, 15px, 0.83em, ama 1.2rem",
 	"contentdroplets-droplet-icon-color-help": "Dhammaan qiimayaasha hex-ka (tusaale ahaan, '#3366cc') waxaa loo isticmaali karaa midabbada, sidoo kale sharraxaadaha midabbada CSS sida 'yellow', 'blue', ama 'black'",
-	"contentdroplets-droplet-icon-orientation-help": "Qiimayaal ayaa loo dejin karaa hantida CSS ee 'vertical-align' si loo hagaajiyo iswaafajinta astaanta: 'baseline', 'text-top', 'text-bottom', 'sub', ama 'super'"
+	"contentdroplets-droplet-icon-orientation-help": "Qiimayaal ayaa loo dejin karaa hantida CSS ee 'vertical-align' si loo hagaajiyo iswaafajinta astaanta: 'baseline', 'text-top', 'text-bottom', 'sub', ama 'super'",
+	"contentdroplets-droplet-icon-class-help": "Waxaa la taageeraa astaamaha Bootstrap Icons (tusaale, 'bi bi-clock') iyo Font Awesome Free (tusaale, 'fa-solid fa-house'). Fasallada kale ma soo bandhigaan astaan.",
+	"contentdroplets-droplet-icon-alt-label": "Sharaxaad loogu talagalay akhristayaasha shaashadda",
+	"contentdroplets-droplet-icon-alt-help": "Sharax waxa astaantu ka dhigan tahay haddii ay gudbinayso macluumaad. Madhan ka tag haddii astaantu tahay qurxin keliya; markaas akhristayaasha shaashaddu ma akhrin doonaan."
 }
