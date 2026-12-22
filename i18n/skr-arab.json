@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"contentdroplets-droplet-text-box-important": "اہم سنیہا",
@@ -24,5 +25,29 @@
 	"contentdroplets-droplet-icon-name": "آئیکان",
 	"contentdroplet-dialog-action-close": "منسوخ",
 	"contentdroplet-dialog-action-insert": "درج کرو",
-	"contentdroplets-droplet-code-name": "کوڈ"
+	"contentdroplets-droplet-code-name": "کوڈ",
+	"contentdroplets-desc": "پہلے توں مقرر مواد ٹکڑے پاوݨ کیتے VisualEditor انضمام",
+	"contentdroplets-droplet-text-box-success": "کامیابی پیغام",
+	"contentdroplets-droplet-text-box-warning": "انتباہ پیغام",
+	"contentdroplets-droplet-text-box-success-desc": "کامیابی نوٹ کیتے رنگین پینل رلیندی ہے",
+	"contentdroplets-droplet-text-box-warning-desc": "انتباہ نوٹ کیتے رنگین پینل رلیندی ہے",
+	"contentdroplets-droplet-text-box-important-desc": "اہم نوٹ کیتے رنگین پینل رلیندی ہے",
+	"contentdroplets-droplet-text-box-note-desc": "نوٹ کیتے رنگین پینل رلیندی ہے",
+	"contentdroplets-droplet-text-box-tip-desc": "ٹپ کیتے رنگین پینل رلیندی ہے",
+	"contentdroplets-droplet-text-box-neutral-desc": "متن پینل رلیندی ہے",
+	"contentdroplets-category-label-visualization": "تصور",
+	"contentdroplets-droplet-text-box-type-label": "ڈبہ قسم",
+	"contentdroplets-droplet-icon-class-label": "آئیکن CSS کلاس",
+	"contentdroplets-droplet-icon-orientation-label": "عمودی سمت",
+	"contentdroplets-droplet-icon-description": "آئیکن پائیندی ہے",
+	"contentdroplet-droplets-dialog-title": "مواد قطرے",
+	"contentdroplets-droplet-code-desc": "کوڈ مثالاں کیتے نمایاں حصہ",
+	"contentdroplets-droplet-dialog-search-placeholder-label": "مواد قطرے ڳولو",
+	"contentdroplets-toolbar-icon-title": "مواد قطرے رلاؤ",
+	"contentdroplets-droplet-icon-font-size-help": "فونٹ سائز ٹھیک کرݨ کیتے، اکائی ݙسݨی لازمی ہے، مثال دے طور تے 15px، 0.83em، یا 1.2rem",
+	"contentdroplets-droplet-icon-color-help": "رنگاں کیتے ساریاں ہیکس قدراں (مثال دے طور تے '#3366cc') ورتیاں ونڄ سڳدیاں ہِن، نالے CSS رنگ وضاحتاں جیویں 'yellow'، 'blue'، یا 'black'",
+	"contentdroplets-droplet-icon-orientation-help": "آئیکن دی سمت ٹھیک کرݨ کیتے CSS خاصیت 'vertical-align' کیتے قدراں لائیاں ونڄ سڳدیاں ہِن: 'baseline'، 'text-top'، 'text-bottom'، 'sub'، یا 'super'",
+	"contentdroplets-droplet-icon-class-help": "Bootstrap Icons (مثال دے طور تے 'bi bi-clock') تے Font Awesome Free آئیکن (مثال دے طور تے 'fa-solid fa-house') دا سہارا ݙتا ویندے۔ ٻئے کلاس آئیکن کائنی ݙکھیندے۔",
+	"contentdroplets-droplet-icon-alt-label": "سکرین ریڈراں کیتے وضاحت",
+	"contentdroplets-droplet-icon-alt-help": "جے آئیکن ڄاݨکاری ݙیندے تاں ݙساؤ جو ایندا کیا مطلب ہے۔ جے آئیکن صرف سجاوٹ ہے تاں خالی چھوڑو؛ ول ایہ سکرین ریڈراں توں لُکایا ویسی۔"
 }
